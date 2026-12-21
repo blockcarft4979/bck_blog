@@ -1,7 +1,7 @@
 ---
 title: "再谈我自己"
 description: "一些心里话"
-date: "2026-12-06"
+date: "2026-12-22"
 categories: ["随笔"]
 tags: ["随笔"]
 ---
